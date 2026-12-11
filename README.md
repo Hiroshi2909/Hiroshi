@@ -9,7 +9,6 @@ Desenvolvedor Python em Goiânia. Crio e mantenho os sistemas internos do 3º Re
 - **Sistemas web** com Python e Flask, do modelo de dados à publicação
 - **Integrações por API** e automação de rotinas
 - **Servidores Linux**, publicação automática e testes no GitHub Actions
-- **IA aplicada** ao trabalho, com cuidado com os dados pessoais (LGPD)
 
 ### Destaques
 
